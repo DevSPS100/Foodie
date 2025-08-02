@@ -1,0 +1,145 @@
+body{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: yellow;
+}
+
+.tasty1 {
+  color: #450be7;
+  font-size: 1.2em;
+  font-style: italic;
+  font-weight: bold;
+  margin-left: 20px;
+}
+
+.tasty2{
+    color: #450be7;
+    font-size: 1.2em;
+    font-style: italic;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.tasty3{
+  color: #450be7;
+  font-size: 1.2em;
+  font-style: italic;
+  font-weight: bold;
+  margin-left: 20px;
+}
+
+.sps1{
+  border-radius: 50px;
+  display: flex;
+  width: 400px;
+  height: 230px;
+  filter: drop-shadow(5px 5px 5px #1407cc);
+}
+
+
+.sps2{
+  border-radius: 50px;
+  display: flex;
+  width: 400px;
+  height: 230px;
+  filter: drop-shadow(5px 5px 5px #1407cc);
+}
+
+.sps3{
+  border-radius: 50px;
+  display: flex;
+  width: 400px;
+  height: 230px;
+  filter: drop-shadow(5px 5px 5px #1407cc);
+}
+
+
+.btn{
+  margin-top: 30px;
+  margin-left: 120px;
+}
+
+.btn1{
+  color: #450be7;
+  background-color: #19fa05;
+  border: none;
+  font-weight: bolder;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-left: 50px;
+  padding: 10px;
+  width: 300px;
+}
+
+.btn1:active{
+  background-color: #8e0e00;
+  color: #ffffff;
+}
+
+
+.btn2{
+  color: #450be7;
+  background-color: #19fa05;
+  border: none;
+  font-weight: bolder;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-left: 50px;
+  padding: 10px;
+  width: 300px;
+}
+
+
+.btn2:active{
+  background-color: #8e0e00;
+  color: #ffffff;
+}
+
+
+
+
+.price1{
+color: #19fa05;
+font-size: 1.2em;
+font-style: italic;
+font-weight: bold;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.price2{
+  color: #19fa05;
+  font-size: 1.2em;
+  font-style: italic;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.price3{
+  color: #19fa05;
+  font-size: 1.2em;
+  font-style: italic;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.section1{
+  vertical-align: top;
+  margin-left: 40px;
+  margin-top: 40px;
+}
+
+
+.section2{
+  vertical-align: top;
+  margin-left: 40px;
+  margin-top: 40px;
+}
+
+.section3{
+  vertical-align: top;
+  margin-left: 40px;
+  margin-top: 40px;
+}
+
